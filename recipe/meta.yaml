@@ -3,7 +3,7 @@
 
 package:
   name: r-rphylopic
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b25a6a4fe54c28bcb0a26620323963b1547277592c045a60e43105d611ee1127
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
